@@ -344,9 +344,9 @@
   </div>
 
   <div id="viewport">
-    <div id="layer-left" class="scene-layer" style="background-image: url('./left.jpg');"></div>
-    <div id="layer-center" class="scene-layer active" style="background-image: url('./center.jpg');"></div>
-    <div id="layer-right" class="scene-layer" style="background-image: url('./right.jpg');"></div>
+    <div id="layer-left" class="scene-layer" style="background-image: url('./left.jpg.JPEG');"></div>
+    <div id="layer-center" class="scene-layer active" style="background-image: url('./center.jpg.JPEG');"></div>
+    <div id="layer-right" class="scene-layer" style="background-image: url('./right.jpg.JPEG');"></div>
 
     <canvas id="fx-canvas"></canvas>
     <div class="vignette"></div>
@@ -430,7 +430,7 @@
 
       /* 检测三张同源图片是否都能正常加载 */
       function checkImages() {
-        var names = ['left.jpg', 'center.jpg', 'right.jpg'];
+        var names = ['left.jpg.JPEG', 'center.jpg.JPEG', 'right.jpg.JPEG'];
         var missing = [];
         var checked = 0;
         names.forEach(function (name) {
